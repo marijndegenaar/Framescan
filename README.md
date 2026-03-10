@@ -33,3 +33,11 @@ For multi-page scans:
 ```bash
 python -m framescan recompose page1.png page2.png -o output.mp4
 ```
+
+### Web UI
+
+A Streamlit-based UI is also available for both decompose and recompose workflows:
+
+```bash
+streamlit run app.py
+```
