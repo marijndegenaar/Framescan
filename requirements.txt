@@ -1,0 +1,6 @@
+click
+opencv-python
+Pillow
+qrcode[pil]
+reportlab
+numpy
